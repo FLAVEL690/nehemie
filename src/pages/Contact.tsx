@@ -50,10 +50,11 @@ export default function Contact() {
           <img 
             src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=2000&auto=format&fit=crop" 
             alt="Contact Nehemie BTP" 
-            className="w-full h-full object-cover object-center opacity-15 mix-blend-luminosity"
+            className="w-full h-full object-cover object-center opacity-35 md:opacity-45"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-slate-950/40 via-slate-950/80 to-slate-950"></div>
+          <div className="absolute inset-0 bg-gradient-to-b from-slate-950/20 via-slate-950/60 to-slate-950"></div>
         </div>
+
         <div className="absolute inset-0 bg-grid-pattern opacity-20 z-0"></div>
         <div className="absolute top-1/2 left-1/4 w-[400px] h-[400px] bg-orange-600/10 rounded-full blur-[100px] pointer-events-none z-0"></div>
         
