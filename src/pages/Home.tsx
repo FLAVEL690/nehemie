@@ -93,7 +93,7 @@ export default function Home() {
         
         {/* Image overlay */}
         <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/80 to-transparent z-10" />
-        <div className="absolute right-0 top-0 bottom-0 w-full lg:w-1/2 opacity-35 lg:opacity-60 bg-[url('https://i.pinimg.com/736x/fa/9f/c9/fa9fc9a8c28360e3ae9d6d27bccae28f.jpg')] bg-cover bg-center" />
+        <div className="absolute right-0 top-0 bottom-0 w-full lg:w-1/2 opacity-35 lg:opacity-60 bg-[url('https://i.pinimg.com/1200x/b0/ee/d2/b0eed260b7f9142419475ac373ace2ce.jpg')] bg-cover bg-center" />
 
 
         <div className="container relative mx-auto px-4 md:px-6 z-20 pt-20">
